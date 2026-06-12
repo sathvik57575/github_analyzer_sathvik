@@ -62,7 +62,7 @@ PORT=3000
 DB_HOST=localhost
 DB_PORT=3306
 DB_USER=root
-DB_PASSWORD=Bhanu@74
+DB_PASSWORD=***********
 DB_NAME=github_analyzer_sathvik
 GITHUB_TOKEN=your_github_token   # optional, increases rate limit
 ```
